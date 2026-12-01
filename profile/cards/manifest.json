@@ -9,19 +9,18 @@
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 199298,
+      "bytes": 192209,
       "fonts": {
         "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
-        "700": "01368",
         "800": " DGaghinrsvy",
-        "mono": " $&-/0126ABCDEFGHILNOPQRSTUWYabcdeghiklmnoprstuvwxy~\u00b7"
+        "mono": " $&-/ABDEFGHILNRTUWabcdeghiklmnoprstuvwxy~"
       }
     },
     {
       "file": "02-about.svg",
       "width": 1280,
       "height": 660,
-      "bytes": 32967,
+      "bytes": 32925,
       "fonts": {
         "500": " &,-.?ACGHIRSWabcdefghilmnoprstuvwxy",
         "700": " ,.ADGabceghinorstvy",
@@ -33,7 +32,7 @@
       "file": "03-tech-stack.svg",
       "width": 1280,
       "height": 552,
-      "bytes": 421554,
+      "bytes": 421512,
       "fonts": {
         "500": " +-.3458ABCDEFGHIJLMNPQRSTUVWabcdefghijklmnoprstuvwxyz\u00b7",
         "700": " .Tbilmnorsty",
@@ -45,9 +44,9 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23289,
+      "bytes": 23375,
       "fonts": {
-        "700": " ,.014GHbeimnrstu",
+        "700": " ,.0145GHbeimnrstu",
         "800": "B",
         "mono": " ()+-./012468ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
@@ -56,7 +55,7 @@
       "file": "05-languages.svg",
       "width": 630,
       "height": 465,
-      "bytes": 40579,
+      "bytes": 40537,
       "fonts": {
         "500": "CDLOPQSTaceghinoprty",
         "700": " ,.Labeghinstuwy",
@@ -67,10 +66,10 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19268,
+      "bytes": 19182,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "1368",
+        "800": "1468",
         "mono": " -/012456ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
@@ -78,7 +77,7 @@
       "file": "07-contribution-tetris.svg",
       "width": 1280,
       "height": 461,
-      "bytes": 296482,
+      "bytes": 296440,
       "fonts": {
         "700": " .CTbeinorstu",
         "mono": " -./01235679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
@@ -88,7 +87,7 @@
       "file": "08-activity.svg",
       "width": 1280,
       "height": 423,
-      "bytes": 36374,
+      "bytes": 36329,
       "fonts": {
         "700": " ,.06Tadehilmnosty",
         "mono": " -/01235689ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
@@ -98,9 +97,9 @@
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40167,
+      "bytes": 40261,
       "fonts": {
-        "700": " .01248Sadfilmnostuw",
+        "700": " .012458Sadfilmnostuw",
         "800": "I\u00b7",
         "mono": " ,-/01269ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
@@ -109,18 +108,18 @@
       "file": "10-achievements.svg",
       "width": 1280,
       "height": 354,
-      "bytes": 25217,
+      "bytes": 14073,
       "fonts": {
-        "500": " BEGPQSYacdehiklnorstuwxy",
+        "500": " Pabceghilmnptuv",
         "700": " .Eadeghlnortwy",
-        "mono": " ,/01ABDEGHILNOPRSVWYabcdeghilmnoprstuvy\u00b7"
+        "mono": " ,/01GHPabcdeghilmnoprstuvy\u00b7"
       }
     },
     {
       "file": "11-coding.svg",
       "width": 1280,
       "height": 414,
-      "bytes": 66134,
+      "bytes": 66092,
       "fonts": {
         "700": " .Pacefhioprst",
         "800": "+02CGHLRacdefhknorst\u2014",
@@ -131,7 +130,7 @@
       "file": "11b-hackerblocks.svg",
       "width": 1280,
       "height": 130,
-      "bytes": 12608,
+      "bytes": 12566,
       "fonts": {
         "700": " .ABHaceklnors\u2197",
         "800": "BH",
@@ -142,7 +141,7 @@
       "file": "12-project-1.svg",
       "width": 630,
       "height": 294,
-      "bytes": 22232,
+      "bytes": 22190,
       "fonts": {
         "500": " -.Macdeghilmnoprstuw",
         "700": "\u2197",
@@ -154,7 +153,7 @@
       "file": "12-project-2.svg",
       "width": 630,
       "height": 294,
-      "bytes": 24812,
+      "bytes": 24770,
       "fonts": {
         "500": " &,.ADQabcdeghimnorstuvwx",
         "700": "\u2197",
@@ -166,7 +165,7 @@
       "file": "12-project-3.svg",
       "width": 630,
       "height": 294,
-      "bytes": 39922,
+      "bytes": 39880,
       "fonts": {
         "500": " .Bacdehilnorstuvw",
         "700": "\u2197",
@@ -178,7 +177,7 @@
       "file": "12-project-4.svg",
       "width": 630,
       "height": 294,
-      "bytes": 23206,
+      "bytes": 23164,
       "fonts": {
         "500": " -.23DEHPSUabcdeghiklmnoprtvwy",
         "700": "\u2197",
@@ -190,7 +189,7 @@
       "file": "13-link-1.svg",
       "width": 180,
       "height": 88,
-      "bytes": 6146,
+      "bytes": 6104,
       "fonts": {
         "700": "GHbitu"
       }
@@ -199,7 +198,7 @@
       "file": "13-link-2.svg",
       "width": 180,
       "height": 88,
-      "bytes": 5750,
+      "bytes": 5708,
       "fonts": {
         "700": "ILdeikn"
       }
@@ -208,7 +207,7 @@
       "file": "13-link-3.svg",
       "width": 180,
       "height": 88,
-      "bytes": 5040,
+      "bytes": 4998,
       "fonts": {
         "700": "Eailm"
       }
@@ -217,7 +216,7 @@
       "file": "13-link-4.svg",
       "width": 180,
       "height": 88,
-      "bytes": 6324,
+      "bytes": 6282,
       "fonts": {
         "700": "CLdeot"
       }
@@ -226,7 +225,7 @@
       "file": "13-link-5.svg",
       "width": 180,
       "height": 88,
-      "bytes": 19202,
+      "bytes": 19160,
       "fonts": {
         "700": "Cdefho"
       }
@@ -235,7 +234,7 @@
       "file": "13-link-6.svg",
       "width": 180,
       "height": 88,
-      "bytes": 6954,
+      "bytes": 6912,
       "fonts": {
         "700": "FG"
       }
@@ -244,7 +243,7 @@
       "file": "13-link-7.svg",
       "width": 180,
       "height": 88,
-      "bytes": 5748,
+      "bytes": 5706,
       "fonts": {
         "700": "HRaceknr"
       }
@@ -253,7 +252,7 @@
       "file": "14-footer.svg",
       "width": 1280,
       "height": 116,
-      "bytes": 7524,
+      "bytes": 7482,
       "fonts": {
         "mono": " '+.ACDEGHIJNOPRSTVYabcdefghiklmnoprstuy\u00b7\u2014"
       }
