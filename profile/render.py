@@ -53,23 +53,15 @@ def request(url, payload=None, token=None):
     req=urllib.request.Request(url,data=json.dumps(payload).encode() if payload else None,headers=headers)
     with urllib.request.urlopen(req, timeout=25) as response: return response.read()
 
-def sample_data(today):
-    rng=random.Random(28); start=today-dt.timedelta(days=364)
-    days=[]
-    for n in range(365):
-        d=start+dt.timedelta(days=n)
-        count=rng.choices([0,1,2,4,6,9,14,20],[30,12,15,15,12,8,6,2])[0]
-        days.append({'date':d.isoformat(),'weekday':(d.weekday()+1)%7,'contributionCount':count})
-    return {'sample':True,'reason':'No usable GitHub GraphQL response', 'days':days,
-      'total':sum(d['contributionCount'] for d in days),'commits':814,'prs':47,'issues':23,
-      'stars':128,'followers':86,'repos':32,'contributed':14,'created':'2023-06-15',
-      'languages':{'Python':480000,'C++':270000,'TypeScript':190000,'JavaScript':140000,'HTML':80000,'Other':40000},
-      'language_partial':False,'achievements':[], 'achievement_status':'unavailable', 'date':today.isoformat()}
+def unavailable_data(today):
+    return {'sample':True, 'reason':'No usable GitHub GraphQL response', 'days':[],
+            'achievements':[], 'achievement_status':'Public achievement data unavailable',
+            'date':today.isoformat()}
 
 def github_data(today, force_sample=False):
-    d=sample_data(today); token=os.getenv('GITHUB_TOKEN','')
+    d=unavailable_data(today); token=os.getenv('GITHUB_TOKEN','')
     if force_sample or not token:
-        d['reason']='Explicit sample mode' if force_sample else 'GITHUB_TOKEN not available'
+        d['reason']='Offline mode' if force_sample else 'GitHub token unavailable'
         return d
     query='''query($login:String!,$from:DateTime!,$to:DateTime!,$cursor:String){
       user(login:$login){ createdAt followers{totalCount} repositories(privacy:PUBLIC,ownerAffiliations:OWNER,first:100,after:$cursor){
@@ -106,7 +98,7 @@ def github_data(today, force_sample=False):
           stars=sum(r['stargazerCount'] for r in repos if not r['isFork']),contributed=first['repositoriesContributedTo']['totalCount'],
           created=first['createdAt'][:10],languages=lang,language_partial=partial)
     except Exception as exc:
-        print('GraphQL unavailable; rendering clearly labelled sample data:',type(exc).__name__)
+        print('GraphQL unavailable:',type(exc).__name__)
     return d
 
 class AchievementParser(HTMLParser):
@@ -201,7 +193,7 @@ class Canvas:
         self.text(36,43,f'{n:02d} /',15,ORANGE,'mono'); self.text(106,46,title,30,TEXT,'700')
         self.text(36,77,subtitle,14,MUTED,'mono')
     def source(self,d,y=None):
-        label='SAMPLE DATA · '+d['reason'] if d['sample'] else 'GITHUB GRAPHQL · '+d['date']+' UTC'
+        label='DATA UNAVAILABLE · '+d['reason'] if d['sample'] else 'GITHUB GRAPHQL · '+d['date']+' UTC'
         self.text(36,y or self.h-22,label,11,ORANGE if d['sample'] else MUTED,'mono')
 
 CSS='''
@@ -220,7 +212,13 @@ text{font-kerning:none;font-variant-ligatures:none} .still{display:none}
 
 def render_card(name,w,h,draw,d,out,static=False):
     canvases=[Canvas(w,h,True,'s')] if static else [Canvas(w,h,False,'m'),Canvas(w,h,True,'s')]
-    for c in canvases: draw(c,d)
+    for c in canvases:
+        if d['sample'] and name in {'04-stats','05-languages','06-streak','07-contribution-tetris','08-activity','09-trophies'}:
+            c.text(36,57,name[3:].replace('-',' ').title(),30,TEXT,'700')
+            c.text(w/2,h/2,'GitHub data unavailable',24,MUTED,'500','middle')
+            c.source(d)
+        else:
+            draw(c,d)
     used={k:set() for k in FONTS}
     for c in canvases:
         for k,v in c.used.items(): used[k].update(v)
@@ -229,7 +227,7 @@ def render_card(name,w,h,draw,d,out,static=False):
     body=''.join(f'<g class="{"still" if c.static and not static else "motion" if not c.static else "static"}">{"".join(c.parts)}</g>' for c in canvases)
     svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">
 <title id="title">{E(name.replace('-',' ').title())} — {E(CFG['name'])}</title>
-<desc id="desc">Self-contained profile card. {'Sample GitHub metrics, not actual account statistics.' if d['sample'] else 'Public GitHub metrics.'} Animation has a complete reduced-motion fallback.</desc>
+<desc id="desc">Self-contained profile card with a reduced-motion fallback.</desc>
 <defs>{defs}</defs><style>{style}</style><rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="18" fill="{BG}" stroke="{BORDER}"/>{body}</svg>'''
     ET.fromstring(svg)
     path=out/(name+'.svg')
@@ -245,7 +243,7 @@ def header(c,d):
     week=[0]*52
     for i,day in enumerate(d['days'][-364:]): week[min(51,i//7)]+=day['contributionCount']
     mx=max(week) or 1
-    for i,val in enumerate(week):
+    for i,val in enumerate(week if not d['sample'] else []):
         a=2*math.pi*i/52-math.pi/2; r=140; r2=r+8+22*val/mx
         c.line(cx+r*math.cos(a),cy+r*math.sin(a),cx+r2*math.cos(a),cy+r2*math.sin(a),HEAT[min(5,int(val/mx*5))],5,'stroke-linecap="round"')
     c.group(f'style="transform-origin:{cx}px {cy}px;'+('animation:spin 16s linear infinite' if not c.static else '')+'"')
@@ -271,6 +269,7 @@ def header(c,d):
         c.circle(x,y,20,'#191C1C',f'stroke="{BORDER}"'); c.icon(key,x-10,y-10,20,SAGE if i%2 else ORANGE)
     c.end()
     c.rect(137,460,214,28,'#1C2A21',14); c.circle(155,474,4,SAGE); c.text(168,479,'BUILDING WITH INTENT',11,SAGE,'mono')
+    c.group('transform="translate(0 55)"')
     c.text(490,76,'~/github $ whoami',18,ORANGE,'mono')
     size=min(70,700/max(1,width(CFG['name'],70,'800'))*70)
     c.text(486,160,CFG['name'],size,TEXT,'800')
@@ -296,10 +295,7 @@ def header(c,d):
             c.path(f'M491,{y-5} L501,{y-12} L511,{y-5} L501,{y+1}Z','none',f'stroke="{SAGE}" stroke-width="1.5"')
         else: c.path(f'M494,{y-10} L488,{y-4} L494,{y+2} M506,{y-10} L512,{y-4} L506,{y+2}','none',f'stroke="{SAGE}" stroke-width="1.5"')
         c.text(525,y,row,16,MUTED,'500')
-    c.line(490,382,1237,382)
-    for i,(key,label) in enumerate([('followers','FOLLOWERS'),('stars','STARS'),('repos','PUBLIC REPOS'),('total','YEAR CONTRIBUTIONS')]):
-        x=490+i*187; c.text(x,427,num(d[key]),30,TEXT,'700'); c.text(x,453,label,10,MUTED,'mono')
-    c.source(d,499)
+    c.end()
     if d['_avatar_sample']: c.text(245,491,'SAMPLE AVATAR',10,ORANGE,'mono','middle')
 
 def about(c,d):
@@ -517,11 +513,13 @@ def trophies(c,d):
 def achievements_card(c,d):
     c.title(10,'Earned along the way.','Public GitHub achievements · original glyphs, observed tiers')
     entries=d['achievements']; sample=not entries
-    if sample: entries=[{'slug':x,'tier':1} for x in ['pull-shark','quickdraw','yolo','pair-extraordinaire','starstruck','galaxy-brain']]
+    if sample:
+        c.text(640,187,d['achievement_status'],22,MUTED,'500','middle')
+        return
     entries=entries[:7]; step=1120/max(len(entries),1)
     for i,a in enumerate(entries):
         x=80+step*(i+.5); y=181; color=ACCENTS[i%4]
-        c.group(f'style="transform-origin:{x}px {y}px;'+(f'animation:flip {10+i}s ease-in-out infinite' if not c.static else '')+'" opacity="'+('.5' if sample else '1')+'"')
+        c.group(f'style="transform-origin:{x}px {y}px;'+(f'animation:flip {10+i}s ease-in-out infinite' if not c.static else '')+'"')
         points=[(x+58*math.cos(math.pi/6+j*math.pi/3),y+58*math.sin(math.pi/6+j*math.pi/3)) for j in range(6)]
         c.path(polygon(points),'#1B1E20',f'stroke="{color}" stroke-width="2"')
         # Drawn, deliberately non-official badge glyphs.
@@ -533,9 +531,8 @@ def achievements_card(c,d):
             star=[(x+(29 if j%2==0 else 13)*math.cos(-math.pi/2+j*math.pi/5),y+(29 if j%2==0 else 13)*math.sin(-math.pi/2+j*math.pi/5)) for j in range(10)]
             c.path(polygon(star),color)
         c.end(); c.text(x,269,a['slug'].replace('-',' ').title(),13,TEXT,'500','middle')
-        if a['tier']>1 and not sample: c.rect(x+22,y+30,40,25,color,10); c.text(x+42,y+48,'x'+str(a['tier']),12,BG,'mono','middle')
-        if sample: c.text(x,291,'PREVIEW',10,MUTED,'mono','middle')
-    c.text(36,332,('BADGE PREVIEWS ONLY · '+d['achievement_status']) if sample else 'SCRAPED FROM PUBLIC PROFILE · '+d['date'],11,ORANGE if sample else MUTED,'mono')
+        if a['tier']>1: c.rect(x+22,y+30,40,25,color,10); c.text(x+42,y+48,'x'+str(a['tier']),12,BG,'mono','middle')
+    c.text(36,332,'PUBLIC GITHUB PROFILE · '+d['date'],11,MUTED,'mono')
 
 def coding(c,d):
     c.title(11,'Practice is part of the process.','Platform counts are profile-provided, not automatically verified')
@@ -611,7 +608,7 @@ def readme(static=False):
     for i,item in enumerate(CFG['links']):
         im=img(f'13-link-{i+1}',item['name']+(' — handle not supplied' if not item['url'] else ''),'13.4%')
         buttons.append(f'<a href="{E(item["url"])}">{im}</a>' if item['url'] else im)
-    rows+=[' '.join(buttons),'<br /><br />',img('14-footer','Thanks for stopping by — let’s build something that scales.'),'','</div>','', '<details><summary>Project notes &amp; data sources</summary>','', '### Knowledge Retrieval','', 'Document question-answering project using Python, n8n, ChromaDB and FAISS for embedding retrieval and context-grounded responses. This overview is retained from my previous profile; a standalone public repository link has not been supplied.','', 'GitHub metrics refresh daily. Cards explicitly label sample data when the API is unavailable. Custom ranks and trophies are visual milestones, not official GitHub ratings. Platform counts are self-reported. Some GitHub clients may display static frames.','', '</details>','', '<!-- Update config.json, run python profile/render.py, and commit README.md manually when links change. The scheduled action commits profile/cards only. -->','']
+    rows+=[' '.join(buttons),'<br /><br />',img('14-footer','Thanks for stopping by — let’s build something that scales.'),'','</div>','', '<details><summary>Project notes &amp; data sources</summary>','', '### Knowledge Retrieval','', 'Document question-answering project using Python, n8n, ChromaDB and FAISS for embedding retrieval and context-grounded responses. This overview is retained from my previous profile; a standalone public repository link has not been supplied.','', 'GitHub metrics refresh daily. Cards show an unavailable state when GitHub data cannot be fetched. Custom ranks and trophies are visual milestones, not official GitHub ratings. Platform counts are self-reported. Some GitHub clients may display static frames.','', '</details>','', '<!-- Update config.json, run python profile/render.py, and commit README.md manually when links change. The scheduled action commits profile/cards only. -->','']
     (ROOT/'README.md').write_text('\n'.join(rows),encoding='utf8')
 
 def main():
@@ -629,7 +626,7 @@ def main():
             still=out/'static'; still.mkdir(exist_ok=True)
             render_card(name,w,h,draw,d,still,True)
     # No avatar, tokens, private records or raw API responses in the manifest.
-    (out/'manifest.json').write_text(json.dumps({'mode':'static' if static else 'animated','data':'sample' if d['sample'] else 'github','reason':d['reason'],'as_of':d['date'],'achievements':d['achievement_status'],'cards':manifest},indent=2),encoding='utf8')
+    (out/'manifest.json').write_text(json.dumps({'mode':'static' if static else 'animated','data':'unavailable' if d['sample'] else 'github','reason':d['reason'],'as_of':d['date'],'achievements':d['achievement_status'],'cards':manifest},indent=2),encoding='utf8')
     if out==(HERE/'cards').resolve(): readme(static)
     print(f'Rendered {len(manifest)} cards in {out} ({"STATIC" if static else "animated + reduced-motion"}; {"SAMPLE" if d["sample"] else "GitHub"} metrics).')
 

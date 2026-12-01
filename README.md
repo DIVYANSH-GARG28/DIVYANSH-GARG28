@@ -41,7 +41,7 @@
 
 Document question-answering project using Python, n8n, ChromaDB and FAISS for embedding retrieval and context-grounded responses. This overview is retained from my previous profile; a standalone public repository link has not been supplied.
 
-GitHub metrics refresh daily. Cards explicitly label sample data when the API is unavailable. Custom ranks and trophies are visual milestones, not official GitHub ratings. Platform counts are self-reported. Some GitHub clients may display static frames.
+GitHub metrics refresh daily. Cards show an unavailable state when GitHub data cannot be fetched. Custom ranks and trophies are visual milestones, not official GitHub ratings. Platform counts are self-reported. Some GitHub clients may display static frames.
 
 </details>
 
