@@ -1,0 +1,262 @@
+{
+  "mode": "animated",
+  "data": "sample",
+  "reason": "Explicit sample mode",
+  "as_of": "2026-12-01",
+  "achievements": "unavailable",
+  "cards": [
+    {
+      "file": "01-header.svg",
+      "width": 1280,
+      "height": 522,
+      "bytes": 199157,
+      "fonts": {
+        "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
+        "700": ",123568",
+        "800": " DGaghinrsvy",
+        "mono": " $&-/ABCDEFGHILMNOPRSTUWYabcdeghiklmnoprstuvwxy~\u00b7"
+      }
+    },
+    {
+      "file": "02-about.svg",
+      "width": 1280,
+      "height": 660,
+      "bytes": 32998,
+      "fonts": {
+        "500": " &,-.?ACGHIRSWabcdefghilmnoprstuvwxy",
+        "700": " ,.ADGabceghinorstvy",
+        "800": "DG",
+        "mono": " ./02ACEFGHILMNORSTUabcdehilmnoprstuxy\u00b7"
+      }
+    },
+    {
+      "file": "03-tech-stack.svg",
+      "width": 1280,
+      "height": 552,
+      "bytes": 421585,
+      "fonts": {
+        "500": " +-.3458ABCDEFGHIJLMNPQRSTUVWabcdefghijklmnoprstuvwxyz\u00b7",
+        "700": " .Tbilmnorsty",
+        "800": "ABDEHILNOPRSU",
+        "mono": " &+,-/01236;ACDEFGIKLMNOPRSTUVWYabcdefghiklmnoprstvwxy\u00b7"
+      }
+    },
+    {
+      "file": "04-stats.svg",
+      "width": 630,
+      "height": 465,
+      "bytes": 23812,
+      "fonts": {
+        "700": " ,.123478GHbeimnrstu",
+        "800": "A",
+        "mono": " ()+-./01234ABCDEGHIKLMNOPRSTUabcdefghilmnoprstuvwx\u00b7"
+      }
+    },
+    {
+      "file": "05-languages.svg",
+      "width": 630,
+      "height": 465,
+      "bytes": 42892,
+      "fonts": {
+        "500": "+CHJLMOPSTacehinoprtvy",
+        "700": " ,.Labeghinstuwy",
+        "mono": " %+,-./012345678ABDELMOPSTYabcdefghiklmnoprstuwxy\u00b7"
+      }
+    },
+    {
+      "file": "06-streak.svg",
+      "width": 1280,
+      "height": 367,
+      "bytes": 19961,
+      "fonts": {
+        "700": " .BRSadehiloptuw",
+        "800": ",012568",
+        "mono": " -/01234567ABCDEGILMNOPRSTUWYabcdegiklmnoprstuvwx\u00b7\u2192"
+      }
+    },
+    {
+      "file": "07-contribution-tetris.svg",
+      "width": 1280,
+      "height": 461,
+      "bytes": 295617,
+      "fonts": {
+        "700": " .CTbeinorstu",
+        "mono": " -./01257ADEFJKLMNOPSTWabcdegilmnopqrstuvxy\u00b7"
+      }
+    },
+    {
+      "file": "08-activity.svg",
+      "width": 1280,
+      "height": 423,
+      "bytes": 35453,
+      "fonts": {
+        "700": " ,.06Tadehilmnosty",
+        "mono": " -/012368ADEKLMPSTabcdeghilmnoprstuvxy\u00b7"
+      }
+    },
+    {
+      "file": "09-trophies.svg",
+      "width": 1280,
+      "height": 478,
+      "bytes": 40224,
+      "fonts": {
+        "700": " .1234678Sadfilmnostuw",
+        "800": "I",
+        "mono": " ,/09ABCDEFGHILMNOPQRSTUVWYZabcdefhilmnoprstuvwx\u00b7"
+      }
+    },
+    {
+      "file": "10-achievements.svg",
+      "width": 1280,
+      "height": 354,
+      "bytes": 25200,
+      "fonts": {
+        "500": " BEGPQSYacdehiklnorstuwxy",
+        "700": " .Eadeghlnortwy",
+        "mono": " ,/01ABDEGHILNOPRSVWYabcdeghilmnoprstuvy\u00b7"
+      }
+    },
+    {
+      "file": "11-coding.svg",
+      "width": 1280,
+      "height": 414,
+      "bytes": 66165,
+      "fonts": {
+        "700": " .Pacefhioprst",
+        "800": "+02CGHLRacdefhknorst\u2014",
+        "mono": " +,-./0123:ACDEFILMNOPRSTUVabcdefghiklmnoprstuvwxy"
+      }
+    },
+    {
+      "file": "11b-hackerblocks.svg",
+      "width": 1280,
+      "height": 130,
+      "bytes": 12639,
+      "fonts": {
+        "700": " .ABHaceklnors\u2197",
+        "800": "BH",
+        "mono": " -134589BCabcdefgiklmnoprstv\u00b7"
+      }
+    },
+    {
+      "file": "12-project-1.svg",
+      "width": 630,
+      "height": 294,
+      "bytes": 22263,
+      "fonts": {
+        "500": " -.Macdeghilmnoprstuw",
+        "700": "\u2197",
+        "800": "DEcenot",
+        "mono": " -/01BCDEHIJLOPRTUXbcehilnoprtuwy"
+      }
+    },
+    {
+      "file": "12-project-2.svg",
+      "width": 630,
+      "height": 294,
+      "bytes": 24843,
+      "fonts": {
+        "500": " &,.ADQabcdeghimnorstuvwx",
+        "700": "\u2197",
+        "800": " KRadegilnortvw",
+        "mono": " /02BCDEHIJLOPRTUXbcehilnortuvwy"
+      }
+    },
+    {
+      "file": "12-project-3.svg",
+      "width": 630,
+      "height": 294,
+      "bytes": 39953,
+      "fonts": {
+        "500": " .Bacdehilnorstuvw",
+        "700": "\u2197",
+        "800": "ACEINOPTX_",
+        "mono": " /03BCDEHIJLOPRTUXbchilnotuy"
+      }
+    },
+    {
+      "file": "12-project-4.svg",
+      "width": 630,
+      "height": 294,
+      "bytes": 23237,
+      "fonts": {
+        "500": " -.23DEHPSUabcdeghiklmnoprtvwy",
+        "700": "\u2197",
+        "800": "-NRdeorv",
+        "mono": " +/04BCDEHIJLOPRTUXbcilu"
+      }
+    },
+    {
+      "file": "13-link-1.svg",
+      "width": 180,
+      "height": 88,
+      "bytes": 6177,
+      "fonts": {
+        "700": "GHbitu"
+      }
+    },
+    {
+      "file": "13-link-2.svg",
+      "width": 180,
+      "height": 88,
+      "bytes": 5781,
+      "fonts": {
+        "700": "ILdeikn"
+      }
+    },
+    {
+      "file": "13-link-3.svg",
+      "width": 180,
+      "height": 88,
+      "bytes": 5071,
+      "fonts": {
+        "700": "Eailm"
+      }
+    },
+    {
+      "file": "13-link-4.svg",
+      "width": 180,
+      "height": 88,
+      "bytes": 6355,
+      "fonts": {
+        "700": "CLdeot"
+      }
+    },
+    {
+      "file": "13-link-5.svg",
+      "width": 180,
+      "height": 88,
+      "bytes": 19233,
+      "fonts": {
+        "700": "Cdefho"
+      }
+    },
+    {
+      "file": "13-link-6.svg",
+      "width": 180,
+      "height": 88,
+      "bytes": 6985,
+      "fonts": {
+        "700": "FG"
+      }
+    },
+    {
+      "file": "13-link-7.svg",
+      "width": 180,
+      "height": 88,
+      "bytes": 5779,
+      "fonts": {
+        "700": "HRaceknr"
+      }
+    },
+    {
+      "file": "14-footer.svg",
+      "width": 1280,
+      "height": 116,
+      "bytes": 7555,
+      "fonts": {
+        "mono": " '+.ACDEGHIJNOPRSTVYabcdefghiklmnoprstuy\u00b7\u2014"
+      }
+    }
+  ]
+}

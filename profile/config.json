@@ -1,0 +1,44 @@
+{
+  "username": "DIVYANSH-GARG28",
+  "name": "Divyansh Garg",
+  "roles": ["Automation & AI engineer", "RAG systems builder", "Full-stack problem solver", "Embedded systems explorer"],
+  "location": "New Delhi, India",
+  "college": "I.T.S. Engineering College, Greater Noida",
+  "education": "B.Tech CSE · 3rd year · affiliated to AKTU",
+  "learning": "Exploring reliable AI, retrieval & cloud systems",
+  "status": "Open to engineering roles",
+  "bio": [
+    ["What do you build?", "Automations, AI systems & useful software."],
+    ["What is your engineering style?", "Clear contracts. Reliable flows. Human context."],
+    ["What are you exploring?", "RAG, vector memory & event-driven systems."],
+    ["What should we build together?", "Something useful. Something that scales."]
+  ],
+  "toolkit_note": "Core skills + exploration palette; not a proficiency ranking",
+  "tools": [
+    ["python", "cplusplus", "javascript", "typescript", "c", "html5", "css3", "mysql", "postgresql", "sqlite", "gnubash", "markdown"],
+    ["fastapi", "flask", "nodedotjs", "react", "nextdotjs", "tailwindcss", "n8n", "pandas", "numpy", "scikitlearn", "pytorch", "neo4j"],
+    ["docker", "git", "github", "amazonaws", "linux", "cloudflare", "arduino", "espressif", "postman", "visualstudiocode", "figma", "telegram"]
+  ],
+  "projects": [
+    {"name": "connectED", "description": "Mentorship graph with structured routing and response-time escalation.", "language": "Python", "tech": ["fastapi", "neo4j", "n8n", "telegram"], "url": "https://github.com/DIVYANSH-GARG28/DIVYANSH-GARG28/blob/main/docs/connectED_README.md", "visibility": "Public write-up"},
+    {"name": "Knowledge Retrieval", "description": "Document Q&A with embeddings, vector search and grounded context.", "language": "Python", "tech": ["python", "n8n", "numpy"], "url": "https://github.com/DIVYANSH-GARG28/DIVYANSH-GARG28#knowledge-retrieval", "visibility": "Public overview"},
+    {"name": "APEX_CONNECT_AI", "description": "Browser voice assistant with structured tools and calendar coordination.", "language": "Python", "tech": ["python", "flask", "javascript"], "url": "https://github.com/DIVYANSH-GARG28/APEX_CONNECT_AI", "visibility": "Public"},
+    {"name": "Node-Rover", "description": "ESP32 telemetry rover with a mapping HUD and non-blocking control.", "language": "C++", "tech": ["cplusplus", "espressif", "arduino"], "url": "https://github.com/DIVYANSH-GARG28/Node-Rover", "visibility": "Public"}
+  ],
+  "coding": [
+    {"name": "LeetCode", "icon": "leetcode", "count": 200, "suffix": "+", "goal": 300, "url": "https://leetcode.com/u/DivyanshGarg2/", "note": "200+ solved · from your profile"},
+    {"name": "CodeChef", "icon": "codechef", "count": null, "goal": null, "url": "https://www.codechef.com/users/divyansh_garg9", "note": "divyansh_garg9 · count not verified"},
+    {"name": "GeeksforGeeks", "icon": "geeksforgeeks", "count": null, "goal": null, "url": "https://www.geeksforgeeks.org/profile/divyanshsb6e", "note": "divyanshsb6e · count not verified"},
+    {"name": "HackerRank", "icon": "hackerrank", "count": null, "goal": null, "url": "https://www.hackerrank.com/profile/divyansh2282006", "note": "divyansh2282006 · count not verified"}
+  ],
+  "links": [
+    {"name": "GitHub", "icon": "github", "url": "https://github.com/DIVYANSH-GARG28"},
+    {"name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/divyansh-garg-305819271/"},
+    {"name": "Email", "icon": "gmail", "url": "mailto:divyanshgarg28@gmail.com"},
+    {"name": "LeetCode", "icon": "leetcode", "url": "https://leetcode.com/u/DivyanshGarg2/"},
+    {"name": "CodeChef", "icon": "codechef", "url": "https://www.codechef.com/users/divyansh_garg9"},
+    {"name": "GFG", "icon": "geeksforgeeks", "url": "https://www.geeksforgeeks.org/profile/divyanshsb6e"},
+    {"name": "HackerRank", "icon": "hackerrank", "url": "https://www.hackerrank.com/profile/divyansh2282006"}
+  ],
+  "hackerblocks": "https://hack.codingblocks.com/app/users/384951"
+}
