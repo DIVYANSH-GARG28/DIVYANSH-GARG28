@@ -2,14 +2,14 @@
   "mode": "animated",
   "data": "github",
   "reason": "",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "achievements": "Public achievement page unavailable",
   "cards": [
     {
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 192213,
+      "bytes": 202501,
       "fonts": {
         "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
         "800": " DGaghinrsvy",
@@ -44,64 +44,64 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23375,
+      "bytes": 23327,
       "fonts": {
-        "700": " ,.0145GHbeimnrstu",
+        "700": " ,.0123GHbeimnrstu",
         "800": "B",
-        "mono": " ()+-./012468ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
+        "mono": " ()+-./012456ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
     },
     {
       "file": "05-languages.svg",
       "width": 630,
       "height": 465,
-      "bytes": 40537,
+      "bytes": 41325,
       "fonts": {
-        "500": "CDLOPQSTaceghinoprty",
+        "500": "DHLMOPQSTaceghinoprty",
         "700": " ,.Labeghinstuwy",
-        "mono": " %+,-./012345679ABCEGHILOPQRSTUYabcdefghiklnoprstuwy\u00b7"
+        "mono": " %+,-./01234568ABCEGHILOPQRSTUYabcdefghiklnoprstuwy\u00b7"
       }
     },
     {
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19318,
+      "bytes": 19354,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "01468",
-        "mono": " -/012456ABCDEGHILNOPQRSTUWYabcdegiklnorstuvw\u00b7\u2192"
+        "800": "01469",
+        "mono": " -/0124569ABCDEGHILNOPQRSTUWYabcdegiklnorstuvw\u00b7\u2192"
       }
     },
     {
       "file": "07-contribution-tetris.svg",
       "width": 1280,
       "height": 461,
-      "bytes": 298745,
+      "bytes": 299428,
       "fonts": {
         "700": " .CTbeinorstu",
-        "mono": " -./012345679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
+        "mono": " -./01235679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
       }
     },
     {
       "file": "08-activity.svg",
       "width": 1280,
       "height": 423,
-      "bytes": 36377,
+      "bytes": 36342,
       "fonts": {
         "700": " ,.06Tadehilmnosty",
-        "mono": " -/012345689ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
+        "mono": " -/012356789ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
       }
     },
     {
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40321,
+      "bytes": 40229,
       "fonts": {
-        "700": " .012458Sadfilmnostuw",
+        "700": " .01236Sadfilmnostuw",
         "800": "I\u00b7",
-        "mono": " ,-/012469ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
+        "mono": " ,-/012569ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
     },
     {
