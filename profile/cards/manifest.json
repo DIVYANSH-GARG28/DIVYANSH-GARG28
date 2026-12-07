@@ -9,11 +9,11 @@
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 202636,
+      "bytes": 202796,
       "fonts": {
         "500": " &+,.0238ABCDEFGIKNSTUacdeghiklnoprstwxy\u00b7",
         "800": " DGaghinrsvy",
-        "mono": " $&/ABDEGHILNPTUWabcdeghiklmnoprstuvwxy~"
+        "mono": " $&/ABDEGHILNPRTUWabcdefghiklmnoprstuvwy~"
       }
     },
     {
@@ -141,48 +141,48 @@
       "file": "12-project-1.svg",
       "width": 630,
       "height": 294,
-      "bytes": 28955,
+      "bytes": 23857,
       "fonts": {
-        "500": " ,.HKSUacdeghiklnorstw",
+        "500": " &.ADFPQacdefghilmnorstuvw",
         "700": "\u2197",
-        "800": " FMOSadilnow",
-        "mono": " /01BCDEHIJKLOPRTUVWXehnoprty"
+        "800": ".Padehil",
+        "mono": " /01BCDEFHIJLOPRSTUVXaceioprtvy"
       }
     },
     {
       "file": "12-project-2.svg",
       "width": 630,
       "height": 294,
-      "bytes": 24225,
+      "bytes": 39959,
       "fonts": {
-        "500": " &.8ADFPQacdefghiklnoprstuvw",
+        "500": " ,.Vabcdefghilnoprstuvwy",
         "700": "\u2197",
-        "800": ".Padehil",
-        "mono": " /02BCDEFHIJLOPRSTUVXaceioprtvy"
+        "800": "Venotx",
+        "mono": " /02ABCDEHIJLNOPRTUVXehnoprty"
       }
     },
     {
       "file": "12-project-3.svg",
       "width": 630,
       "height": 294,
-      "bytes": 39717,
+      "bytes": 25517,
       "fonts": {
-        "500": " .CGVacdefghilnorstuw",
+        "500": " -.Mabcdefghiklmnopqrstuw",
         "700": "\u2197",
-        "800": "Venotx",
-        "mono": " /03ABCDEHIJLNOPRTUVXehnoprty"
+        "800": "DEcenot",
+        "mono": " -/03ABCDEHIJLMOPQRSTUXbcehilnoprtuwy"
       }
     },
     {
       "file": "12-project-4.svg",
       "width": 630,
       "height": 294,
-      "bytes": 22222,
+      "bytes": 24243,
       "fonts": {
-        "500": " -.Macdeghilmnoprstuw",
+        "500": " .Eabcdefghilmnoprstvwy",
         "700": "\u2197",
-        "800": "DEcenot",
-        "mono": " -/04BCDEHIJLOPRTUXbcehilnoprtuwy"
+        "800": "AEGIS",
+        "mono": " +/04ABCDEHIJLMNOPRSTUXehnoprty"
       }
     },
     {
