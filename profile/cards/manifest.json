@@ -9,20 +9,20 @@
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 202545,
+      "bytes": 202636,
       "fonts": {
-        "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
+        "500": " &+,.0238ABCDEFGIKNSTUacdeghiklnoprstwxy\u00b7",
         "800": " DGaghinrsvy",
-        "mono": " $&-/ABDEFGHILNRTUWabcdeghiklmnoprstuvwxy~"
+        "mono": " $&/ABDEGHILNPTUWabcdeghiklmnoprstuvwxy~"
       }
     },
     {
       "file": "02-about.svg",
       "width": 1280,
       "height": 660,
-      "bytes": 32925,
+      "bytes": 33803,
       "fonts": {
-        "500": " &,-.?ACGHIRSWabcdefghilmnoprstuvwxy",
+        "500": " &,-.028?ACDEFGIPQRWabcdefghiklmnoprstuvwxy",
         "700": " ,.ADGabceghinorstvy",
         "800": "DG",
         "mono": " ./02ACEFGHILMNORSTUabcdehilmnoprstuxy\u00b7"
@@ -141,48 +141,48 @@
       "file": "12-project-1.svg",
       "width": 630,
       "height": 294,
-      "bytes": 22190,
+      "bytes": 28955,
       "fonts": {
-        "500": " -.Macdeghilmnoprstuw",
+        "500": " ,.HKSUacdeghiklnorstw",
         "700": "\u2197",
-        "800": "DEcenot",
-        "mono": " -/01BCDEHIJLOPRTUXbcehilnoprtuwy"
+        "800": " FMOSadilnow",
+        "mono": " /01BCDEHIJKLOPRTUVWXehnoprty"
       }
     },
     {
       "file": "12-project-2.svg",
       "width": 630,
       "height": 294,
-      "bytes": 24770,
+      "bytes": 24225,
       "fonts": {
-        "500": " &,.ADQabcdeghimnorstuvwx",
+        "500": " &.8ADFPQacdefghiklnoprstuvw",
         "700": "\u2197",
-        "800": " KRadegilnortvw",
-        "mono": " /02BCDEHIJLOPRTUXbcehilnortuvwy"
+        "800": ".Padehil",
+        "mono": " /02BCDEFHIJLOPRSTUVXaceioprtvy"
       }
     },
     {
       "file": "12-project-3.svg",
       "width": 630,
       "height": 294,
-      "bytes": 39880,
+      "bytes": 39717,
       "fonts": {
-        "500": " .Bacdehilnorstuvw",
+        "500": " .CGVacdefghilnorstuw",
         "700": "\u2197",
-        "800": "ACEINOPTX_",
-        "mono": " /03BCDEHIJLOPRTUXbchilnotuy"
+        "800": "Venotx",
+        "mono": " /03ABCDEHIJLNOPRTUVXehnoprty"
       }
     },
     {
       "file": "12-project-4.svg",
       "width": 630,
       "height": 294,
-      "bytes": 23164,
+      "bytes": 22222,
       "fonts": {
-        "500": " -.23DEHPSUabcdeghiklmnoprtvwy",
+        "500": " -.Macdeghilmnoprstuw",
         "700": "\u2197",
-        "800": "-NRdeorv",
-        "mono": " +/04BCDEHIJLOPRTUXbcilu"
+        "800": "DEcenot",
+        "mono": " -/04BCDEHIJLOPRTUXbcehilnoprtuwy"
       }
     },
     {
