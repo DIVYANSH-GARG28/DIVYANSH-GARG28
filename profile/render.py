@@ -560,6 +560,13 @@ def hackerblocks(c,d):
     c.text(126,87,'Coding Blocks · profile 384951 · problem-solving practice',14,MUTED,'mono')
     c.text(1225,77,'↗',36,ORANGE,'700','end')
 
+def project_card_name(index):
+    # Include the project identity so replacing a slot gives its image a fresh URL.
+    name=CFG['projects'][index]['name']
+    slug=re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
+    return f'12-project-{index+1}-{slug}'
+
+
 def project(index):
     def draw(c,d):
         p=CFG['projects'][index]; color=[ORANGE,BLUSH,SAGE,BUTTER][index]
@@ -603,7 +610,7 @@ def readme(static=False):
     for name,title in [('06-streak','Contribution streaks in the rolling year'),('07-contribution-tetris','Contribution calendar'),('08-activity','Last 60 days of contributions'),('09-trophies','Custom metric milestones, not official GitHub awards'),('10-achievements','Public achievements or labelled previews'),('11-coding','Competitive programming; missing accounts labelled')]: rows+=[img(name,title),'<br /><br />']
     rows+=[f'<a href="{E(CFG["hackerblocks"])}">'+img('11b-hackerblocks','HackerBlocks profile')+'</a>','<br /><br />']
     for i in (0,2):
-        rows+=[ ' '.join(f'<a href="{E(CFG["projects"][j]["url"])}">'+img(f'12-project-{j+1}',CFG['projects'][j]['name'],'49%')+'</a>' for j in [i,i+1]),'<br /><br />']
+        rows+=[ ' '.join(f'<a href="{E(CFG["projects"][j]["url"])}">'+img(project_card_name(j),CFG['projects'][j]['name'],'49%')+'</a>' for j in [i,i+1]),'<br /><br />']
     buttons=[]
     for i,item in enumerate(CFG['links']):
         im=img(f'13-link-{i+1}',item['name']+(' — handle not supplied' if not item['url'] else ''),'13.4%')
@@ -618,7 +625,7 @@ def main():
     out=args.output.resolve(); out.mkdir(parents=True,exist_ok=True); static=os.getenv('STATIC')=='1'
     cards=[('01-header',1280,522,header),('02-about',1280,660,about),('03-tech-stack',1280,552,tech),('04-stats',630,465,stats),('05-languages',630,465,languages),('06-streak',1280,367,streak),('07-contribution-tetris',1280,461,tetris),('08-activity',1280,423,activity),('09-trophies',1280,478,trophies),('10-achievements',1280,354,achievements_card),('11-coding',1280,414,coding)]
     cards.append(('11b-hackerblocks',1280,130,hackerblocks))
-    cards.extend((f'12-project-{i+1}',630,294,project(i)) for i in range(4)); cards.extend((f'13-link-{i+1}',180,88,button(i)) for i in range(7)); cards.append(('14-footer',1280,116,footer))
+    cards.extend((project_card_name(i),630,294,project(i)) for i in range(4)); cards.extend((f'13-link-{i+1}',180,88,button(i)) for i in range(7)); cards.append(('14-footer',1280,116,footer))
     manifest=[]
     for name,w,h,draw in cards:
         manifest.append(render_card(name,w,h,draw,d,out,static))
