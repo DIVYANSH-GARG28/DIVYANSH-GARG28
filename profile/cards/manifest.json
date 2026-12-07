@@ -9,20 +9,20 @@
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 202796,
+      "bytes": 202545,
       "fonts": {
-        "500": " &+,.0238ABCDEFGIKNSTUacdeghiklnoprstwxy\u00b7",
+        "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
         "800": " DGaghinrsvy",
-        "mono": " $&/ABDEGHILNPRTUWabcdefghiklmnoprstuvwy~"
+        "mono": " $&-/ABDEFGHILNRTUWabcdeghiklmnoprstuvwxy~"
       }
     },
     {
       "file": "02-about.svg",
       "width": 1280,
       "height": 660,
-      "bytes": 33803,
+      "bytes": 32925,
       "fonts": {
-        "500": " &,-.028?ACDEFGIPQRWabcdefghiklmnoprstuvwxy",
+        "500": " &,-.?ACGHIRSWabcdefghilmnoprstuvwxy",
         "700": " ,.ADGabceghinorstvy",
         "800": "DG",
         "mono": " ./02ACEFGHILMNORSTUabcdehilmnoprstuxy\u00b7"
@@ -44,9 +44,9 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23437,
+      "bytes": 23441,
       "fonts": {
-        "700": " ,.0145GHbeimnrstu",
+        "700": " ,.0134GHbeimnrstu",
         "800": "B",
         "mono": " ()+-./0124679ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
@@ -66,10 +66,10 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19294,
+      "bytes": 19388,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "136",
+        "800": "1346",
         "mono": " -/012456789ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
@@ -97,9 +97,9 @@
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40313,
+      "bytes": 40289,
       "fonts": {
-        "700": " .012459Sadfilmnostuw",
+        "700": " .012349Sadfilmnostuw",
         "800": "I\u00b7",
         "mono": " ,-/012679ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
@@ -141,48 +141,48 @@
       "file": "12-project-1.svg",
       "width": 630,
       "height": 294,
-      "bytes": 23857,
+      "bytes": 22190,
       "fonts": {
-        "500": " &.ADFPQacdefghilmnorstuvw",
+        "500": " -.Macdeghilmnoprstuw",
         "700": "\u2197",
-        "800": ".Padehil",
-        "mono": " /01BCDEFHIJLOPRSTUVXaceioprtvy"
+        "800": "DEcenot",
+        "mono": " -/01BCDEHIJLOPRTUXbcehilnoprtuwy"
       }
     },
     {
       "file": "12-project-2.svg",
       "width": 630,
       "height": 294,
-      "bytes": 39959,
+      "bytes": 24770,
       "fonts": {
-        "500": " ,.Vabcdefghilnoprstuvwy",
+        "500": " &,.ADQabcdeghimnorstuvwx",
         "700": "\u2197",
-        "800": "Venotx",
-        "mono": " /02ABCDEHIJLNOPRTUVXehnoprty"
+        "800": " KRadegilnortvw",
+        "mono": " /02BCDEHIJLOPRTUXbcehilnortuvwy"
       }
     },
     {
       "file": "12-project-3.svg",
       "width": 630,
       "height": 294,
-      "bytes": 25517,
+      "bytes": 39880,
       "fonts": {
-        "500": " -.Mabcdefghiklmnopqrstuw",
+        "500": " .Bacdehilnorstuvw",
         "700": "\u2197",
-        "800": "DEcenot",
-        "mono": " -/03ABCDEHIJLMOPQRSTUXbcehilnoprtuwy"
+        "800": "ACEINOPTX_",
+        "mono": " /03BCDEHIJLOPRTUXbchilnotuy"
       }
     },
     {
       "file": "12-project-4.svg",
       "width": 630,
       "height": 294,
-      "bytes": 24243,
+      "bytes": 23164,
       "fonts": {
-        "500": " .Eabcdefghilmnoprstvwy",
+        "500": " -.23DEHPSUabcdeghiklmnoprtvwy",
         "700": "\u2197",
-        "800": "AEGIS",
-        "mono": " +/04ABCDEHIJLMNOPRSTUXehnoprty"
+        "800": "-NRdeorv",
+        "mono": " +/04BCDEHIJLOPRTUXbcilu"
       }
     },
     {
