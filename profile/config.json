@@ -20,10 +20,10 @@
     ["docker", "git", "github", "amazonaws", "linux", "cloudflare", "arduino", "espressif", "postman", "visualstudiocode", "figma", "telegram"]
   ],
   "projects": [
+    {"name": "Padhle.ai", "description": "PDF Q&A with source references and highlighted evidence in the original document.", "language": "JavaScript", "tech": ["javascript", "n8n"], "url": "https://github.com/DIVYANSH-GARG28/Padhle.ai", "visibility": "Prototype"},
+    {"name": "Voxent", "description": "Browser voice assistant with tool calls for Google Calendar scheduling.", "language": "Python", "tech": ["flask", "javascript"], "url": "https://github.com/DIVYANSH-GARG28/Voxent", "visibility": "Prototype"},
     {"name": "connectED", "description": "Mentorship graph with structured routing and response-time escalation.", "language": "Python", "tech": ["fastapi", "neo4j", "n8n", "telegram"], "url": "https://github.com/DIVYANSH-GARG28/DIVYANSH-GARG28/blob/main/docs/connectED_README.md", "visibility": "Public write-up"},
-    {"name": "Knowledge Retrieval", "description": "Document Q&A with embeddings, vector search and grounded context.", "language": "Python", "tech": ["python", "n8n", "numpy"], "url": "https://github.com/DIVYANSH-GARG28/DIVYANSH-GARG28#knowledge-retrieval", "visibility": "Public overview"},
-    {"name": "APEX_CONNECT_AI", "description": "Browser voice assistant with structured tools and calendar coordination.", "language": "Python", "tech": ["python", "flask", "javascript"], "url": "https://github.com/DIVYANSH-GARG28/APEX_CONNECT_AI", "visibility": "Public"},
-    {"name": "Node-Rover", "description": "ESP32 telemetry rover with a mapping HUD and non-blocking control.", "language": "C++", "tech": ["cplusplus", "espressif", "arduino"], "url": "https://github.com/DIVYANSH-GARG28/Node-Rover", "visibility": "Public"}
+    {"name": "AEGIS", "description": "Edge robotics prototype with live telemetry and a watchdog for command loss.", "language": "C++ / Python", "tech": ["espressif", "fastapi", "arduino"], "url": "https://github.com/DIVYANSH-GARG28/AEGIS", "visibility": "Prototype"}
   ],
   "coding": [
     {"name": "LeetCode", "icon": "leetcode", "count": 200, "suffix": "+", "goal": 300, "url": "https://leetcode.com/u/DivyanshGarg2/", "note": "200+ solved · from your profile"},

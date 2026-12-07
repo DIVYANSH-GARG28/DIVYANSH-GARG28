@@ -141,48 +141,48 @@
       "file": "12-project-1.svg",
       "width": 630,
       "height": 294,
-      "bytes": 22190,
+      "bytes": 21358,
       "fonts": {
-        "500": " -.Macdeghilmnoprstuw",
+        "500": " &.ADFPQacdefghilmnorstuvw",
         "700": "\u2197",
-        "800": "DEcenot",
-        "mono": " -/01BCDEHIJLOPRTUXbcehilnoprtuwy"
+        "800": ".Padehil",
+        "mono": " /01BCDEHIJLOPRSTUXaceioprtvy"
       }
     },
     {
       "file": "12-project-2.svg",
       "width": 630,
       "height": 294,
-      "bytes": 24770,
+      "bytes": 37208,
       "fonts": {
-        "500": " &,.ADQabcdeghimnorstuvwx",
+        "500": " .BCGacdefghilnorstuvw",
         "700": "\u2197",
-        "800": " KRadegilnortvw",
-        "mono": " /02BCDEHIJLOPRTUXbcehilnortuvwy"
+        "800": "Venotx",
+        "mono": " /02BCDEHIJLOPRTUXehnoprty"
       }
     },
     {
       "file": "12-project-3.svg",
       "width": 630,
       "height": 294,
-      "bytes": 39880,
+      "bytes": 22266,
       "fonts": {
-        "500": " .Bacdehilnorstuvw",
+        "500": " -.Macdeghilmnoprstuw",
         "700": "\u2197",
-        "800": "ACEINOPTX_",
-        "mono": " /03BCDEHIJLOPRTUXbchilnotuy"
+        "800": "DEcenot",
+        "mono": " -/03BCDEHIJLOPRTUXbcehilnoprtuwy"
       }
     },
     {
       "file": "12-project-4.svg",
       "width": 630,
       "height": 294,
-      "bytes": 23164,
+      "bytes": 21552,
       "fonts": {
-        "500": " -.23DEHPSUabcdeghiklmnoprtvwy",
+        "500": " .Eabcdefghilmnoprstvwy",
         "700": "\u2197",
-        "800": "-NRdeorv",
-        "mono": " +/04BCDEHIJLOPRTUXbcilu"
+        "800": "AEGIS",
+        "mono": " +/04BCDEHIJLOPRTUXehnoprty"
       }
     },
     {
