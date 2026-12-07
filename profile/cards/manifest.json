@@ -44,9 +44,9 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23315,
+      "bytes": 23437,
       "fonts": {
-        "700": " ,.014GHbeimnrstu",
+        "700": " ,.0145GHbeimnrstu",
         "800": "B",
         "mono": " ()+-./0124679ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
@@ -66,10 +66,10 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19444,
+      "bytes": 19294,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "1356",
+        "800": "136",
         "mono": " -/012456789ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
@@ -87,7 +87,7 @@
       "file": "08-activity.svg",
       "width": 1280,
       "height": 423,
-      "bytes": 36453,
+      "bytes": 36456,
       "fonts": {
         "700": " ,.06Tadehilmnosty",
         "mono": " -/012356789ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
@@ -97,9 +97,9 @@
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40173,
+      "bytes": 40313,
       "fonts": {
-        "700": " .01249Sadfilmnostuw",
+        "700": " .012459Sadfilmnostuw",
         "800": "I\u00b7",
         "mono": " ,-/012679ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
