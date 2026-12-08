@@ -2,14 +2,14 @@
   "mode": "animated",
   "data": "github",
   "reason": "",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "achievements": "Public achievement page unavailable",
   "cards": [
     {
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 202545,
+      "bytes": 202535,
       "fonts": {
         "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
         "800": " DGaghinrsvy",
@@ -44,11 +44,11 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23441,
+      "bytes": 23597,
       "fonts": {
-        "700": " ,.0134GHbeimnrstu",
+        "700": " ,.0148GHbeimnrstu",
         "800": "B",
-        "mono": " ()+-./0124679ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
+        "mono": " ()+-./0124689ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
     },
     {
@@ -66,10 +66,10 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19388,
+      "bytes": 19482,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "1346",
+        "800": "1369",
         "mono": " -/012456789ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
@@ -77,31 +77,31 @@
       "file": "07-contribution-tetris.svg",
       "width": 1280,
       "height": 461,
-      "bytes": 295311,
+      "bytes": 296202,
       "fonts": {
         "700": " .CTbeinorstu",
-        "mono": " -./01235679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
+        "mono": " -./012356789ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
       }
     },
     {
       "file": "08-activity.svg",
       "width": 1280,
       "height": 423,
-      "bytes": 36456,
+      "bytes": 36401,
       "fonts": {
         "700": " ,.06Tadehilmnosty",
-        "mono": " -/012356789ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
+        "mono": " -/01235689ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
       }
     },
     {
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40289,
+      "bytes": 40461,
       "fonts": {
-        "700": " .012349Sadfilmnostuw",
+        "700": " .012489Sadfilmnostuw",
         "800": "I\u00b7",
-        "mono": " ,-/012679ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
+        "mono": " ,-/012689ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
     },
     {
