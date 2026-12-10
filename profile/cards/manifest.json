@@ -2,14 +2,14 @@
   "mode": "animated",
   "data": "github",
   "reason": "",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "achievements": "Public achievement page unavailable",
   "cards": [
     {
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 202527,
+      "bytes": 202517,
       "fonts": {
         "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
         "800": " DGaghinrsvy",
@@ -44,11 +44,11 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23295,
+      "bytes": 23325,
       "fonts": {
-        "700": " ,.015GHbeimnrstu",
+        "700": " ,.0125GHbeimnrstu",
         "800": "B",
-        "mono": " ()+-./012469ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
+        "mono": " ()+-./01246ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
     },
     {
@@ -66,10 +66,10 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19168,
+      "bytes": 19176,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "1367",
+        "800": "1567",
         "mono": " -/0124569ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
@@ -77,7 +77,7 @@
       "file": "07-contribution-tetris.svg",
       "width": 1280,
       "height": 461,
-      "bytes": 296805,
+      "bytes": 297552,
       "fonts": {
         "700": " .CTbeinorstu",
         "mono": " -./01235679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
@@ -87,7 +87,7 @@
       "file": "08-activity.svg",
       "width": 1280,
       "height": 423,
-      "bytes": 36440,
+      "bytes": 36434,
       "fonts": {
         "700": " ,.06Tadehilmnosty",
         "mono": " -/01235689ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
@@ -97,7 +97,7 @@
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 39975,
+      "bytes": 39977,
       "fonts": {
         "700": " .0125Sadfilmnostuw",
         "800": "I\u00b7",
