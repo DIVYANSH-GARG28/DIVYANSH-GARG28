@@ -2,14 +2,14 @@
   "mode": "animated",
   "data": "github",
   "reason": "",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "achievements": "Public achievement page unavailable",
   "cards": [
     {
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 202563,
+      "bytes": 202529,
       "fonts": {
         "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
         "800": " DGaghinrsvy",
@@ -44,11 +44,11 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23491,
+      "bytes": 23559,
       "fonts": {
         "700": " ,.01236GHbeimnrstu",
         "800": "B",
-        "mono": " ()+-./01246ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
+        "mono": " ()+-./012467ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
     },
     {
@@ -66,18 +66,18 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19448,
+      "bytes": 19592,
       "fonts": {
         "700": " .BRSadehiloptuw",
         "800": "12369",
-        "mono": " -/01245679ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
+        "mono": " -/012456789ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
     {
       "file": "07-contribution-tetris.svg",
       "width": 1280,
       "height": 461,
-      "bytes": 296805,
+      "bytes": 297552,
       "fonts": {
         "700": " .CTbeinorstu",
         "mono": " -./01235679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
@@ -87,21 +87,21 @@
       "file": "08-activity.svg",
       "width": 1280,
       "height": 423,
-      "bytes": 36587,
+      "bytes": 36600,
       "fonts": {
         "700": " ,.06Tadehilmnosty",
-        "mono": " -/01235689ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
+        "mono": " -/012356789ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
       }
     },
     {
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40137,
+      "bytes": 40197,
       "fonts": {
         "700": " .01236Sadfilmnostuw",
         "800": "I\u00b7",
-        "mono": " ,-/01269ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
+        "mono": " ,-/012679ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
     },
     {
