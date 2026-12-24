@@ -2,7 +2,7 @@
   "mode": "animated",
   "data": "github",
   "reason": "",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "achievements": "Public achievement page unavailable",
   "cards": [
     {
@@ -44,11 +44,11 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23551,
+      "bytes": 23359,
       "fonts": {
         "700": " ,.0126GHbeimnrstu",
         "800": "B",
-        "mono": " ()+-./0123456ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
+        "mono": " ()+-./01246ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
     },
     {
@@ -66,10 +66,10 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19516,
+      "bytes": 19470,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "12568",
+        "800": "01269",
         "mono": " -/01234569ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
@@ -77,31 +77,31 @@
       "file": "07-contribution-tetris.svg",
       "width": 1280,
       "height": 461,
-      "bytes": 296805,
+      "bytes": 297616,
       "fonts": {
         "700": " .CTbeinorstu",
-        "mono": " -./01235679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
+        "mono": " -./012345679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
       }
     },
     {
       "file": "08-activity.svg",
       "width": 1280,
       "height": 423,
-      "bytes": 36659,
+      "bytes": 36704,
       "fonts": {
         "700": " ,.06Tadehilmnosty",
-        "mono": " -/01235689ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
+        "mono": " -/012345689ABCDEGHIKLPQRTUabcdeghilnorstuvy\u00b7"
       }
     },
     {
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40245,
+      "bytes": 40165,
       "fonts": {
-        "700": " .01256Sadfilmnostuw",
+        "700": " .01246Sadfilmnostuw",
         "800": "I\u00b7",
-        "mono": " ,-/012369ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
+        "mono": " ,-/012469ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
     },
     {
