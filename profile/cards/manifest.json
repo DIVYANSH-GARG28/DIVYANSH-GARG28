@@ -2,14 +2,14 @@
   "mode": "animated",
   "data": "github",
   "reason": "",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "achievements": "Public achievement page unavailable",
   "cards": [
     {
       "file": "01-header.svg",
       "width": 1280,
       "height": 522,
-      "bytes": 202519,
+      "bytes": 202515,
       "fonts": {
         "500": " &,.3ABCDEGIKNSTUabcdefghilmnoprstuvwxy\u00b7",
         "800": " DGaghinrsvy",
@@ -44,9 +44,9 @@
       "file": "04-stats.svg",
       "width": 630,
       "height": 465,
-      "bytes": 23823,
+      "bytes": 23799,
       "fonts": {
-        "700": " ,.01268GHbeimnrstu",
+        "700": " ,.01269GHbeimnrstu",
         "800": "B",
         "mono": " ()+-./0123468ABCGHIKLMNOPQRSTUabcdefghilmnoprstuvw\u00b7"
       }
@@ -55,7 +55,7 @@
       "file": "05-languages.svg",
       "width": 630,
       "height": 465,
-      "bytes": 41879,
+      "bytes": 41885,
       "fonts": {
         "500": "DHJLMOPSTacehinoprtvy",
         "700": " ,.Labeghinstuwy",
@@ -66,18 +66,18 @@
       "file": "06-streak.svg",
       "width": 1280,
       "height": 367,
-      "bytes": 19544,
+      "bytes": 19390,
       "fonts": {
         "700": " .BRSadehiloptuw",
-        "800": "12468",
-        "mono": " -/012345679ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
+        "800": "2468",
+        "mono": " -/01234679ABCDEGHILNOPQRSTUWYabcdegiklnorstuw\u00b7\u2192"
       }
     },
     {
       "file": "07-contribution-tetris.svg",
       "width": 1280,
       "height": 461,
-      "bytes": 296803,
+      "bytes": 297550,
       "fonts": {
         "700": " .CTbeinorstu",
         "mono": " -./01235679ABCDEFGHIJKLMNOPQRSTUWabcdegilmnopqrstuvy\u00b7"
@@ -97,9 +97,9 @@
       "file": "09-trophies.svg",
       "width": 1280,
       "height": 478,
-      "bytes": 40317,
+      "bytes": 40493,
       "fonts": {
-        "700": " .01268Sadfilmnostuw",
+        "700": " .012689Sadfilmnostuw",
         "800": "I\u00b7",
         "mono": " ,-/012369ABCEFGHILMNOPQRSTUWYZabcdefhilmnoprstuvw\u00b7"
       }
